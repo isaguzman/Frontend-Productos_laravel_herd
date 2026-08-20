@@ -82,11 +82,17 @@
                         <h3>Lista de productos</h3>
                         <p>Consulta y administra los artículos de tu catálogo.</p>
                     </div>
-                    <label class="search-box">
-                        <span aria-hidden="true">⌕</span>
-                        <span class="sr-only">Buscar productos</span>
-                        <input id="search-input" type="search" placeholder="Buscar producto...">
-                    </label>
+                    <div class="panel-actions">
+                        <label class="filter-checkbox" for="show-inactive-checkbox">
+                            <input id="show-inactive-checkbox" type="checkbox">
+                            <span>Mostrar inactivos</span>
+                        </label>
+                        <label class="search-box">
+                            <span aria-hidden="true">⌕</span>
+                            <span class="sr-only">Buscar productos</span>
+                            <input id="search-input" type="search" placeholder="Buscar producto...">
+                        </label>
+                    </div>
                 </div>
 
                 <div class="table-wrapper">

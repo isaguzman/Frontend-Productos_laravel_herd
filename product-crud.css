@@ -83,6 +83,10 @@ h2, h3, p { margin-top: 0; }
 .panel-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 29px 31px 27px; border-bottom: 1px solid var(--line); background: linear-gradient(90deg, #fff, #f8fcfb); }
 .panel-toolbar h3 { margin: 0 0 7px; font-family: "Space Grotesk", sans-serif; font-size: 21px; }
 .panel-toolbar p { margin: 0; color: var(--muted); font-size: 13px; }
+.panel-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.filter-checkbox { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--muted); cursor: pointer; user-select: none; }
+.filter-checkbox input { accent-color: var(--green); width: 16px; height: 16px; cursor: pointer; }
+.filter-checkbox:hover { color: var(--ink); }
 .search-box { display: flex; align-items: center; width: min(100%, 280px); height: 45px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); background: #fff; }
 .search-box input { width: 100%; border: 0; outline: 0; color: var(--ink); background: transparent; font-size: 13px; }
 .table-wrapper { overflow-x: auto; }
@@ -99,6 +103,8 @@ td { padding: 21px 24px; border-top: 1px solid var(--line); font-size: 14px; ver
 .actions { display: flex; gap: 7px; }
 .icon-button { display: grid; width: 32px; height: 32px; place-items: center; border: 1px solid var(--line); border-radius: 6px; color: var(--navy); background: #fff; font-size: 16px; }
 .icon-button:hover { border-color: var(--green); color: var(--green-dark); background: var(--green-pale); }
+.icon-button.activate { color: var(--green-dark); }
+.icon-button.activate:hover { border-color: var(--green); color: var(--green-dark); background: var(--green-pale); }
 .icon-button.delete:hover { border-color: #f0a0a0; color: #c34c4c; background: #fff0f0; }
 .empty-state { padding: 52px 20px; text-align: center; }
 .empty-icon { color: var(--green); font-size: 36px; }
